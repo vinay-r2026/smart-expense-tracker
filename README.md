@@ -8,3 +8,11 @@ A REST API built with Node.js and Express to manage personal expenses.
 ## Installation
 ```bash
 npm install
+
+## to start the server
+
+npm start
+
+## to test the application
+
+npm test
